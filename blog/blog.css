@@ -1,0 +1,14 @@
+.article { max-width: 760px; margin: 0 auto; padding: 140px 24px 96px; font-size: 17px; line-height: 1.75; }
+.article h1 { font-size: clamp(34px, 5vw, 52px); font-weight: 500; line-height: 1.1; margin: 16px 0; }
+.article h2 { font-size: 26px; font-weight: 500; line-height: 1.25; margin: 48px 0 16px; }
+.article h3 { font-size: 18px; font-weight: 500; margin: 24px 0 8px; }
+.article p { margin-bottom: 16px; }
+.article a { color: inherit; }
+.article ul, .article ol { padding-left: 22px; margin-bottom: 16px; }
+.article li { margin-bottom: 8px; }
+.article pre { background: var(--gray-100); padding: 20px; font-family: var(--font-mono); font-size: 13px; white-space: pre-wrap; }
+.article table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 15px; }
+.article th, .article td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.article-meta { font-family: var(--font-mono); font-size: 11px; color: var(--gray-600); }
+.article-cta { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--line); }
+.article .article-cta a { color: var(--white); }
